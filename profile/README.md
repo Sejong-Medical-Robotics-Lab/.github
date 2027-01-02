@@ -12,7 +12,8 @@
 | [g1-edu](https://github.com/Sejong-Medical-Robotics-Lab/g1-edu) | Unitree G1 휴머노이드 | MuJoCo 시뮬레이터, LocoClient 예제, ROS 2 상태 토픽 |
 | [g1-real](https://github.com/Sejong-Medical-Robotics-Lab/g1-real) | Unitree G1 실기체 | 시퀀스 실행기, 관절 상태 모니터링 도구 |
 | [go2-edu](https://github.com/Sejong-Medical-Robotics-Lab/go2-edu) | Unitree Go2 사족보행 | Gazebo(Classic) 시뮬레이션, sport mode 관제, 미션 주행 |
-| [rm75-edu](https://github.com/Sejong-Medical-Robotics-Lab/rm75-edu) | RealMan RM75 매니퓰레이터 | MoveIt 2와 RViz demo 모드, 그리퍼, pick-and-place 미션 |
+| [fr3-edu](https://github.com/Sejong-Medical-Robotics-Lab/fr3-edu) | Franka FR3 매니퓰레이터 | MoveIt 2와 RViz demo 모드, 그리퍼, pick-and-place 미션 |
+| [rm75-edu](https://github.com/Sejong-Medical-Robotics-Lab/rm75-edu) | RealMan RM75 매니퓰레이터 | 2026 하계 교육의 기록 (2027 동계부터 fr3-edu 를 씁니다) |
 
 학부연구생의 학습 기록은 [`study-연도-이름`](https://github.com/orgs/Sejong-Medical-Robotics-Lab/repositories?q=study-) 저장소에 있습니다.
 
